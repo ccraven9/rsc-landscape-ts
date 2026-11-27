@@ -1,4 +1,4 @@
-const { cssColor, rgb2hsv, hsv2hex } = require('color-functions');
+const { cssColor, rgb2hsv, hsv2hex } = require('@swiftcarrot/color-fns');
 
 // number of different colours used in floor tiles
 const MAX_TERRAIN_COLOURS = 256;
