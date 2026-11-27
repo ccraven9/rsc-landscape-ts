@@ -26,7 +26,7 @@
   "homepage": "https://github.com/2003scape/rsc-landscape#readme",
   "dependencies": {
     "@2003scape/rsc-archiver": "^1.1.1",
-    "canvas": "^2.6.1",
+    "canvas": "^3.2.3",
     "chalk": "^4.1.0",
     "color-functions": "^3.0.1",
     "mkdirp-promise": "^5.0.1",
