@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
 const fs = require('fs').promises;
-const mkdirp = require('mkdirp-promise');
+const { mkdirp } = require('mkdirp');
 const path = require('path');
 const pkg = require('../package');
 const yargs = require('yargs');
@@ -47,7 +47,7 @@ async function parseArchives(argv, landscape) {
 }
 
 yargs
-    .scriptName('rsc-landscape')
+    .scriptName('rsc-landscape-ts')
     .version(pkg.version)
     .command(
         'generate-map <archives..>',

@@ -1,14 +1,14 @@
 {
-  "name": "@2003scape/rsc-landscape",
+  "name": "@2003scape/rsc-landscape-ts",
   "version": "2.0.1",
   "description": "(de)serialize runescape classic landscape files",
   "main": "./src/index.js",
   "bin": {
-    "rsc-landscape": "./src/bin.js"
+    "rsc-landscape-ts": "./src/bin.js"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/2003scape/rsc-landscape.git"
+    "url": "git+https://github.com/ccraven9/rsc-landscape-ts.git"
   },
   "keywords": [
     "runescape",
@@ -21,15 +21,15 @@
   "author": "2003Scape Team",
   "license": "AGPL-3.0+",
   "bugs": {
-    "url": "https://github.com/2003scape/rsc-landscape/issues"
+    "url": "https://github.com/ccraven9/rsc-landscape-ts/issues"
   },
-  "homepage": "https://github.com/2003scape/rsc-landscape#readme",
+  "homepage": "https://github.com/ccraven9/rsc-landscape-ts#readme",
   "dependencies": {
     "@2003scape/rsc-archiver": "^1.1.1",
-    "canvas": "^2.6.1",
+    "@swiftcarrot/color-fns": "^3.2.0",
+    "canvas": "^3.2.3",
     "chalk": "^4.1.0",
-    "color-functions": "^3.0.1",
-    "mkdirp-promise": "^5.0.1",
+    "mkdirp": "^3.0.1",
     "yargs": "^16.1.0"
   }
 }

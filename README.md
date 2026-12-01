@@ -1,11 +1,17 @@
-# rsc-landscape
+# rsc-landscape-ts
+
+> **Fork notice:** This is a fork of
+> [`2003scape/rsc-landscape`](https://github.com/2003scape/rsc-landscape),
+> maintained by [@ccraven9](https://github.com/ccraven9) as part of a
+> modernization effort for the 2003scape ecosystem.
+
 (de)serialize runescape classic landscape files. parse the original `land` and
 `maps` archives into a tile objects, dump PNGs, make changes and encode +
 compress them back to an original archive.
 
 ![](./doc/worldmap-final.png?raw=true)
 
-*a world map generated with rsc-landscape*
+*a world map generated with rsc-landscape-ts*
 
 ![](./doc/map-comparison.gif?raw=true)
 ![](./doc/map-comparison2.gif?raw=true)
@@ -20,28 +26,28 @@ digsite, shilo village, etc.).
 
 ## install
 
-    $ npm install @2003scape/rsc-landscape # -g for CLI program
+    $ npm install @2003scape/rsc-landscape-ts # -g for CLI program
 
 ## cli usage
 ```
-rsc-landscape <command>
+rsc-landscape-ts <command>
 
 Commands:
-  rsc-landscape generate-map <archives..>  generate world map png
-  rsc-landscape dump-json <archives..>     dump JSON files of each sector
-  rsc-landscape pack-json <directory>      generate land and maps archives from
+  rsc-landscape-ts generate-map <archives..>  generate world map png
+  rsc-landscape-ts dump-json <archives..>     dump JSON files of each sector
+  rsc-landscape-ts pack-json <directory>      generate land and maps archives from
                                            directory of JSON files
-  rsc-landscape print-sector <archives..>  print coloured sector to terminal
+  rsc-landscape-ts print-sector <archives..>  print coloured sector to terminal
 
 Options:
   --help     Show help                                                 [boolean]
   --version  Show version number                                       [boolean]
 ```
 
-    $ rsc-landscape generate-map land* maps* -O object-locs.json \
+    $ rsc-landscape-ts generate-map land* maps* -O object-locs.json \
         -p map-points.json -l map-labels.json # generate worldmap.png
-    $ rsc-landscape generate-map land* maps* --plane 3 -o dungeons.png
-    $ rsc-landscape print-sector land* maps* -x 50 -y 50 -z 0 -c 2 # lumbridge
+    $ rsc-landscape-ts generate-map land* maps* --plane 3 -o dungeons.png
+    $ rsc-landscape-ts print-sector land* maps* -x 50 -y 50 -z 0 -c 2 # lumbridge
 
 ## example
 ```javascript

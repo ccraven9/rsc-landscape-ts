@@ -2,7 +2,7 @@
 
 const chalk = require('chalk');
 const { createCanvas } = require('canvas');
-const { cssColor, rgb2hex } = require('color-functions');
+const { cssColor, rgb2hex } = require('@swiftcarrot/color-fns');
 
 // size of a square tile in pixels
 const TILE_SIZE = 3;
