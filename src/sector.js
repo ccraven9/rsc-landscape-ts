@@ -355,11 +355,13 @@ class Sector {
                 const val = mapData[offset++] & 0xff;
 
                 if (val < 192) {
-                    this.wallsDiagonal[tile++] = val + Tile.NW_SE_OFFSET;
-
                     if (val > 0) {
+                        this.wallsDiagonal[tile] = val + Tile.NW_SE_OFFSET;
+
                         this.empty = false;
                     }
+
+                    tile += 1;
                 } else {
                     tile += val - 192;
                 }
@@ -417,11 +419,13 @@ class Sector {
                 const val = mapData[offset++] & 0xff;
 
                 if (val < 128) {
-                    this.wallsDiagonal[tile++] = val + Tile.NW_SE_OFFSET;
-
                     if (val > 0) {
+                        this.wallsDiagonal[tile] = val + Tile.NW_SE_OFFSET;
+
                         this.empty = false;
                     }
+
+                    tile += 1;
                 } else {
                     tile += val - 128;
                 }
